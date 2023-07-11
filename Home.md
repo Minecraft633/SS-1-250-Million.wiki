@@ -1,7 +1,5 @@
 Welcome to the SS-1-250-Million wiki!
-This wiki contains all you need to know to contributing to the project! Here are the upcoming things:
-* More TNOs/Draft Planets
-* Object Names
+This wiki contains all you need to know to contributing to the project! Here are the upcoming things: https://trello.com/b/zbubah4p/solar-system-scaled-1250-million
 
 ***
 
